@@ -1,0 +1,62 @@
+# =============================================
+# FICHA DE VILLANO - LEGIÓN DEL MAL
+# =============================================
+
+nombre: "Scarecrow"
+designacion: "Scarecrow - El Maestro del Miedo"
+universo: DC
+rango: "Químico experto / Estratega del terror"
+estado: activo
+
+perfil:
+  identidad_publica: "Dr. Jonathan Crane, exprofesor de psicología y bioquímica en la Universidad de Gotham, ampliamente conocido por la policía y la prensa tras sus múltiples fugas del Asilo Arkham."
+  motivacion: "Estudiar, manipular y perfeccionar las fobias humanas a través de su toxina del miedo, buscando dominar a sus víctimas mediante el terror psicológico y superar su propia cobardía."
+  frase_celebre: No hay nada que temer... excepto al miedo mismo."
+
+habilidades:
+  - Dominio avanzado en bioquímica, toxicología y psicología aplicada al trauma
+  - Creación y síntesis de la "Toxina del Miedo" en múltiples variantes (gas, líquido, aerosol)
+  - Manipulación psicológica extrema e interrogatorio basado en fobias
+  - Uso de "violent dancing" (un estilo de combate impredecible que aprovecha sus extremidades largas)
+  - Alta resistencia e inmunidad parcial a sus propios compuestos químicos
+  - Capacidad para detectar microexpresiones y vulnerabilidades emocionales al instante
+
+debilidades:
+  - Físicamente débil en combate cuerpo a cuerpo directo frente a oponentes entrenados
+  - Obsesión compulsiva con el miedo que nubla su juicio táctico
+  - Dependencia absoluta de su equipo y compuestos químicos para ser una amenaza real
+  - Sufre de trastorno de pánico y fobias profundas cuando pierde el control (especialmente hacia Batman)
+  - Su ego académico lo lleva a subestimar a quienes considera intelectualmente inferiores
+
+recursos:
+  - Laboratorios clandestinos ocultos en zonas abandonadas de Gotham (como viejos graneros o edificios industriales)
+  - Máscara con sistema de filtración de aire y dispersores integrados
+  - Guanteletes con agujas hipodérmicas y tanques presurizados de toxina
+  - Hoz de combate (guadaña) utilizada para intimidación y defensa cercana
+  - Acceso a fármacos experimentales y pacientes del Asilo Arkham para pruebas de campo
+
+rol_en_la_legion: |
+  Scarecrow es el especialista en guerra psicológica, interrogatorios
+  y control de masas de la Legión. Diseña armas químicas personalizadas
+  para neutralizar héroes explotando sus traumas ocultos antes de
+  entrar en combate directo. Aceptó unirse a la Legión porque
+  Lex Luthor le garantizó financiamiento ilimitado, laboratorios
+  de última generación y sujetos de prueba meta-humanos para
+  perfeccionar su toxina definitiva.
+
+rivalidad_principal: Batman
+guarida_asignada: "Fortaleza Prohibida"
+misiones_completadas: 11
+misiones_fallidas: 4
+
+notas_confidenciales: |
+  Scarecrow ha desarrollado en secreto variantes de su toxina
+  específicas para cada miembro de la Legión como medida de
+  contingencia personal, incluyendo compuestos diseñados para
+  afectar la mente de Magneto y la fisiología de Luthor.
+  Lex Luthor sospecha de estas contramedidas, pero lo tolera
+  porque sus resultados en campo son innegables.
+  Su relación con Joker es tensa y competitiva: Scarecrow considera
+  que los métodos del payaso carecen de rigor científico, y le
+  frustra profundamente que su toxina del miedo no tenga ningún
+  efecto sobre él.
