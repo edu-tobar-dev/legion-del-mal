@@ -2,7 +2,7 @@
 name: Bug report template
 about: Ayudanos a mejorar
 title: 'Bug: '
-labels: bug, enhancement
+labels: bug, enhancement, Mejora de Software
 assignees: edu-tobar-dev
 type: Bug
 
