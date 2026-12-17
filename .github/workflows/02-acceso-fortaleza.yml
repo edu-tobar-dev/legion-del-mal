@@ -1,7 +1,6 @@
 name: 🌋 Acceso a la Fortaleza
 
-on:
-    workflow_dispatch:
+on: push
 
 jobs:
     acceso-a-la-base:
