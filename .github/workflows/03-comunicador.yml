@@ -28,6 +28,16 @@ on:
                     - 🟡Alta
                     - 🔴Crítica
 
+            cow_sample:
+                description: 'Imagen de cow para terminal'
+                required: true
+                type: choice
+                options:
+                    - cat
+                    - cube
+                    - ghostbusters
+                    - mule
+
 jobs:
     transmitir-mensaje:
         # Tipo de runner
@@ -47,7 +57,7 @@ jobs:
                 echo ""
                 echo "Fecha: $(date -u +"%d/%m/%Y - %H:%M UTC") "
                 echo "----------- Mensaje --------------"
-                cowsay -f eyes "${{ inputs.mensaje }}"
+                cowsay -f "${{ inputs.cow_sample }}" "${{ inputs.mensaje }}"
                 echo ""
                 echo " -----  ${{ inputs.villano }}"
                 echo "....."
