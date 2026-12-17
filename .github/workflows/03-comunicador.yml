@@ -18,7 +18,7 @@ on:
                 description: 'Mensaje para el consejo'
                 required: true
                 default: 'La misión fue un éxito'
-                
+
             prioridad:
                 description: 'Nivel de Prioridad'
                 required: true
@@ -34,4 +34,10 @@ jobs:
         runs-on: ubuntu-latest
 
         steps:
-            - uses: action/checkout@v4
+            - name: Imprimir inputs
+              run: |
+                echo "Inputs"
+                echo ""
+                echo "Villano: ${{ inputs.villano }}"
+                echo "Nivel: ${{ inputs.prioridad }}"
+                echo "Mensaje: ${{ inputs.mensaje }}"
