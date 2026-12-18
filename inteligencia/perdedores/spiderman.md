@@ -67,3 +67,7 @@
 - **Spider-Man: Into the Spider-Verse / Un nuevo universo** (2018) — Miles Morales asume el manto arácnido junto a variantes de otras dimensiones frente a Kingpin
 - **Spider-Man: Across the Spider-Verse / A través del Spider-Verso** (2023) — Viaje multiversal contra La Mancha y conflicto con la Sociedad Arácnida de Miguel O'Hara
 - **Spider-Man: Beyond the Spider-Verse** *(estreno programado: junio de 2027)* — Cierre de la trilogía animada con Miles atrapado en la Tierra-42
+
+## Estrategia recomendada
+
+**Atacar en conjunto Doctor Octopus y Sandman** evitando que Spiderman se sume a la batalla.
