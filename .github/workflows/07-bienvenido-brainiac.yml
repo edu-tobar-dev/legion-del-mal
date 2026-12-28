@@ -20,7 +20,7 @@ jobs:
         uses: actions/github-script@v9.0.0
         with:
           script: |
-            const autor = context.payload.issue.user.login;
+            const autor = github.event.issue.user.login;
             const cuerpo = [
               `🧠 **Saludos, ${autor}.**`,
               '',
