@@ -1,11 +1,11 @@
 name: 🤖 Bienvenido Brainiac - Nuevo issue
 
 on:
-  # issues:
-  #   types: [opened]
+  issues:
+    types: [opened]
 
   ## remover esto cuando lo tengan listo para prod
-  workflow_dispatch:
+  ##workflow_dispatch:
 
 permissions:
   issues: write
@@ -20,7 +20,7 @@ jobs:
         uses: actions/github-script@v9.0.0
         with:
           script: |
-            const autor = github.event.issue.user.login;
+            const autor = context.payload.issue.user.login;
             const cuerpo = [
               `🧠 **Saludos, ${autor}.**`,
               '',
